@@ -40,18 +40,18 @@ After all that:
 *Change the _user_name _so that Jupyter Notebook opens in a useful location
 
 Packages used by NMRfilter:
-pip install pandas
-pip install configparser
-pip install os
-pip install subprocess
-pip install igraph
-pip install louvain
-pip install rdkit
-pip install click
-pip install cirpy
-pip install sklearn
-pip install pubchempy
-pip install numpy==1.20.0
-pip install numba==0.53.1 (to run with numpy==1.20.0)
-pip install torch
-pip install tqdm
+* pip install pandas
+* pip install configparser
+* pip install os
+* pip install subprocess
+* pip install igraph
+* pip install louvain
+* pip install rdkit
+* pip install click
+* pip install cirpy
+* pip install sklearn
+* pip install pubchempy
+* pip install numpy==1.20.0
+* pip install numba==0.53.1 (to run with numpy==1.20.0)
+* pip install torch
+* pip install tqdm
