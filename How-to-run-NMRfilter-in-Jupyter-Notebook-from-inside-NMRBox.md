@@ -55,3 +55,10 @@ Packages used by NMRfilter:
 * pip install numba==0.53.1 (to run with numpy==1.20.0)
 * pip install torch
 * pip install tqdm
+
+OBS: The Notebook (nmrfilter.ipynb) should be opened from the nmrfilter-master directory (downloaded from github.com/stefhk3/nmrfilter) and all projects should be organized inside another directory nmrfilterprojects (as shown here github.com/stefhk3/nmrfilterprojects).
+* main directory
+> * nmrfiler-master
+> * nmrfilterprojects
+>> * project_1 (e.g. brugmansiaAlkaloids_DL)
+>>> * the required files are inside project_1: peak list (realspectrum.csv); SMILES structures of the candidates (testall.sdf); and candidate names (testallnames.txt)
